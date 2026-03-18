@@ -1,0 +1,4 @@
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^/^.]{3,})/?([^/^.]*)/?([^/^.]*)/?([^/^.]*)/?(.html)?$  /index.php?mod=$1&action=$2&rid=$3 [NC,L,QSA]

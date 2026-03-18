@@ -1,0 +1,210 @@
+@font-face {
+    font-family: gobold;
+    src: url("../fonts/gobold.ttf");
+}
+
+body {
+	margin:0px;
+	padding:0px;
+}
+
+#logo {
+	position:relative;
+	width:600px;
+	height:100px;
+	background-image:url("../../../img/logo.png");
+	margin:0 auto;
+}
+
+#o404 {
+	position:relative;
+	width:600px;
+	height:100px;
+	background-image:url("../../../img/404.png");
+	margin:0 auto;
+}
+
+.scratch-container {
+	position:relative;
+	width:600px;
+	height:182px;
+	margin:0 auto;
+	margin-top:10px;
+}
+
+.scratch-container2 {
+	position:relative;
+	width:600px;
+	height:182px;
+	margin:0 auto;
+}
+
+.scratch-box {
+	width:180px;
+	height:180px;
+	border:1px solid #000;
+}
+
+#s1 {
+	position:absolute;
+	left:0px;
+}
+
+#s2 {
+	position:absolute;
+	left:50%;
+	margin-left:-91px;
+}
+
+#s3 {
+	position:absolute;
+	right:0px;
+}
+
+#s4 {
+	position:absolute;
+	left:25%;
+	margin-left:-90px;
+	margin-top:30px;
+}
+
+#s5 {
+	position:absolute;
+	right:25%;
+	margin-right:-90px;
+	margin-top:30px;
+}
+
+#main-inputs {
+	position:relative;
+	padding:0px;
+	margin:0 auto;
+	text-align:center;
+}
+
+#main-inputs input[type='text'] {
+	width:250px;
+	height:35px;
+	font-family:Tahoma;
+	font-size:20px;
+	text-align:center;
+	font-weight:bold;
+}
+
+.reg-select {
+	width:250px;
+	height:35px;
+	font-family:Tahoma;
+	font-size:20px;
+	text-align:center;
+	font-weight:bold;
+}
+
+#main-inputs input[type='password'] {
+	width:250px;
+	height:35px;
+	font-family:Tahoma;
+	font-size:20px;
+	text-align:center;
+}
+
+.input-text {
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:25px;
+}
+
+#hasznalt-bg {
+	position:fixed;
+	width:100%;
+	height:100%;
+	background:#FF9FA4;
+}
+
+.hasznalt-span {
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:30px;
+	color:red;
+}
+
+.hibas-span {
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:25px;
+	color:red;
+}
+
+.succeed-span {
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:25px;
+	color:green;
+}
+
+.linkContainer {
+	margin-top:40px;
+	position:relative;
+	text-align:center;
+	width:100%;
+}
+
+.centerLink {
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:20px;
+	color:#000;
+}
+
+.facelayer {
+	position:absolute;
+	left:0px;
+	top:0px;
+	width:100%;
+	height:100%;
+	background-color:#fff;
+	text-align:center;
+}
+
+.facebook-text-header {
+	margin-top:10px;
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:40px;
+}
+
+#facebook-message {
+	font-family:gobold;
+	text-transform:uppercase;
+	font-size:30px;
+	color:red;
+}
+
+#close_pic {
+	position:absolute;
+	cursor:pointer;
+	right:10px;
+	top:10px;
+	background-image:url("../../../img/close.png");
+	background-size:100% 100%;
+	width:60px;
+	height:60px;
+}
+
+a {
+	color:#000;
+}
+
+table {
+	margin-left:auto;
+	margin-right:auto;
+	text-align:center;
+	border-spacing:0px;
+	border-collapse: collapse;
+}
+
+td {
+	padding:10px;
+	border-right:1px solid #000;
+	border-left:1px solid #000;
+}
